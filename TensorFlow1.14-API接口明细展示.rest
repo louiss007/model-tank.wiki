@@ -1,4 +1,0 @@
-tf/
-|-- AttrValue/
-|   `-- ListValue.md
-|-- ConfigProto/
