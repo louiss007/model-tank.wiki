@@ -1,4 +1,10 @@
-## tf.data
+## 变量定义
+tf.variable_scope()
+tf.get_variable()
+tf.Variable()
+tf.name_scope()
+tf.placeholder()
+## tf.data【数据处理】
 Dataset
 FixedLengthRecordDataset
 Iterator
@@ -11,7 +17,7 @@ experimental
 CsvDataset
 TFRecordWriter
 make_csv_dataset
-## tf.feature_column
+## tf.feature_column【特征工程】
 bucketized_column
 categorical_column_with_hash_bucket
 categorical_column_with_identity
@@ -31,7 +37,7 @@ sequence_categorical_column_with_vocabulary_list
 sequence_numeric_column
 shared_embedding_columns
 weighted_categorical_column
-## tf.io
+## tf.io【输入输出】
 FixedLenFeature
 FixedLenSequenceFeature
 SparseFeature
@@ -65,7 +71,7 @@ read_file
 tf_record_iterator
 write_file
 write_graph
-## tf.nn
+## tf.nn【网络构建】
 avg_pool
 avg_pool1d
 avg_pool3d
@@ -151,7 +157,7 @@ sufficient_statistics
 weighted_cross_entropy_with_logits
 weighted_moments
 xw_plus_b
-## tf.train
+## tf.train【网络训练】
 AdadeltaOptimizer
 AdagradDAOptimizer
 AdagradOptimizer
@@ -255,7 +261,7 @@ string_input_producer
 summary_iterator
 update_checkpoint_state
 warm_start
-## tf.losses
+## tf.losses【损失函数】
 Reduction
 absolute_difference
 add_loss
@@ -287,7 +293,7 @@ truncated_normal
 uniform_unit_scaling
 variables
 variance_scaling
-## tf.metrics
+## tf.metrics【模型评估】
 accuracy
 auc
 average_precision_at_k
@@ -321,7 +327,7 @@ true_negatives
 true_negatives_at_thresholds
 true_positives
 true_positives_at_thresholds
-## tf.saved_model
+## tf.saved_model【模型存储】
 build_signature_def
 build_tensor_info
 builder
@@ -346,7 +352,7 @@ signature_def_utils
 simple_save
 tag_constants
 utils
-## tf.estimator
+## tf.estimator【估计器】
 BaselineClassifier
 BaselineEstimator
 BaselineRegressor
